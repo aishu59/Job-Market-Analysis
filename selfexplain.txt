@@ -1,0 +1,8 @@
+imp of project
+
+| Line                  | Purpose                           |
+| --------------------- | --------------------------------- |
+| `venv/`               | Ignore Python virtual environment |
+| `__pycache__/`        | Ignore Python cache files         |
+| `.ipynb_checkpoints/` | Ignore Jupyter notebook backups   |
+| `*.pyc`               | Ignore compiled Python files      |
